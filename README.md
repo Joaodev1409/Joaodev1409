@@ -42,13 +42,3 @@ Spring Boot · Big O Notation · Microservices Architecture · Sorting Algorithm
 </p>
 
 ---
-
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joaodev1409&show_icons=true&theme=dark&locale=en" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=joaodev1409&show_icons=true&locale=en&layout=compact&theme=dark" alt="Top Languages" />
-</p>
