@@ -1,44 +1,58 @@
-<h1 align="center">Hi 👋, I'm João Victor</h1>
-<h3 align="center">A passionate Computer Science student from Brazil</h3>
+<h1 align="center">João Victor Guimarães</h1>
+<p align="center"><b>Estagiário de Desenvolvimento · Java, Spring Boot, Python e SQL</b><br>
+Ciência da Computação na UEPB · Campina Grande, PB</p>
 
----
-
-🌱 **Currently learning:**  
-Spring Boot · Big O Notation · Microservices Architecture · Sorting Algorithms
-
-👨‍💻 **All of my projects:**  
-[📂 GitHub Portfolio](https://github.com/Joaodev1409)
-
-📫 **How to reach me:**  
-✉️ joaovictorsag@hotmail.com
-
----
-
-<h3 align="center">🌐 Connect with me</h3>
 <p align="center">
-  <a href="mailto:joaovictorsag@hotmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/Joaodev1409" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <a href="https://joaodev1409.github.io/portfolio"><img src="https://img.shields.io/badge/Portfólio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://linkedin.com/in/joaovictorgdev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:joaovictorsag@hotmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
 ---
 
-<h3 align="center">🛠️ Languages and Tools</h3>
-<p align="center">
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
-  <a href="https://spring.io/"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/></a>
-  <a href="https://reactjs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/></a>
-  <a href="https://www.arduino.cc/"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
-  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
+### Sobre mim
+
+Estudante de Ciência da Computação (UEPB, conclusão prevista para 2028) e monitor de Métodos Avançados em Programação. Trabalho com **back-end em Java/Spring Boot e Python**, **PostgreSQL** e **React com TypeScript**, e busco estágio em back-end ou engenharia de dados.
+
+- 🏫 Desenvolvi com a equipe um sistema de **matrícula online** que já recebeu mais de **1.200 matrículas**
+- ⚡ Reduzi em **73%** o tempo médio das requisições de um back-end em Python, paralelizando as consultas e reescrevendo o SQL
+- 🧪 Publiquei um sistema em Spring Boot com **59 testes automatizados** (JUnit e Testcontainers)
+- 🤖 Uso IA no desenvolvimento (Claude Code) e sou Embaixador Google Estudantil
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,flask,postgres,mysql,ts,js,react,vite,nodejs,docker,git,github,linux&perline=8" alt="Stack">
 </p>
 
----
+### Experiência
+
+| Onde | Cargo | Período |
+|---|---|---|
+| UEPB | Monitor de Métodos Avançados em Programação | 08/2026 – atual |
+| Google, campus UEPB | Embaixador Google Estudantil | 2026 – atual |
+| UEPB, extensão ProgClubCG | Desenvolvedor | 2025 – atual |
+| Colégio Panorama | Estagiário de TI | 08/2025 – atual |
+| Nutes-PB | Estagiário de Desenvolvimento Full Stack | 08/2025 – 09/2026 |
+
+### Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Monitoria MAP**](https://github.com/Joaodev1409/Monitoria-Map-Teste) · [demo](https://monitoria-map.vercel.app) | Fila de atendimento da monitoria de MAP na UEPB: avisa os monitores em tempo real (SSE, e-mail e navegador), registra quem atendeu e em quanto tempo e gera o relatório em CSV. 59 testes automatizados | Java 17, Spring Boot 3, Spring Security, PostgreSQL, React, Docker |
+| [**EAG Pedidos**](https://github.com/Joaodev1409/EAG-final) · [demo](https://eag-final.vercel.app) | Plataforma de pedidos da lanchonete e da loja de artigos religiosos do EAG: cardápio, sacola, PIX, delivery e acompanhamento do pedido em tempo real | React, Vite, Node/Express, PostgreSQL |
+| **Emissor automático de NFS-e** (projeto privado) | Envio automatizado de notas fiscais de serviço ao Emissor Nacional (SEFIN), já com as regras da Reforma Tributária |  |
+| **Ponto eletrônico** (projeto privado) | Sistema de registro de ponto eletrônico |  |
+| **Agendamento escolar** (projeto privado) | Sistema de agendamento para escola |  |
+| **Matrícula online** (projeto privado) | Matrícula escolar online com assinatura digital do contrato; mais de 1.200 matrículas |  |
+| [**Portfólio**](https://github.com/Joaodev1409/portfolio) · [site](https://joaodev1409.github.io/portfolio) | Meu portfólio em português e inglês | TypeScript, React |
+
+### Atividade no GitHub
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Estatísticas do GitHub">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Joaodev1409&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Joaodev1409&theme=tokyonight" alt="Linguagens" width="49%">
+</p>
